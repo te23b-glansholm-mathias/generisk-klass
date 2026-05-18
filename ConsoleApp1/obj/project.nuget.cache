@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5LEOphGFhyw=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\mathias.glansholm\\Documents\\Prog 2\\generisk klass\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mathias.glansholm\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
